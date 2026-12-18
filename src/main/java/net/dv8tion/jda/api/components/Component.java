@@ -137,6 +137,7 @@ public interface Component {
         OVERFLOW_MENU(25, true, false),
         MENU_ACTION_ITEM(26, true, false),
         COLLAPSIBLE(24, true, false),
+        COLOR_PICKER(28, false, true),
         ;
 
         private final int key;

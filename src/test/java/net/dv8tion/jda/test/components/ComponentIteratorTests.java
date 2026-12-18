@@ -60,7 +60,9 @@ public class ComponentIteratorTests {
                         RADIO_GROUP,
                         CHECKBOX_GROUP,
                         CHECKBOX,
-                        MENU_ACTION_ITEM -> {}
+                        MENU_ACTION_ITEM,
+
+                        COLOR_PICKER -> {}
                 case ACTION_ROW -> {
                     ActionRow row = mock(ActionRow.class);
                     ComponentIterator.createStream(Collections.singleton(row)).toList();

@@ -23,6 +23,7 @@ import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.components.checkbox.Checkbox;
 import net.dv8tion.jda.api.components.checkboxgroup.CheckboxGroup;
 import net.dv8tion.jda.api.components.collapsible.Collapsible;
+import net.dv8tion.jda.api.components.colorpicker.ColorPicker;
 import net.dv8tion.jda.api.components.container.Container;
 import net.dv8tion.jda.api.components.filedisplay.FileDisplay;
 import net.dv8tion.jda.api.components.label.Label;
@@ -144,6 +145,11 @@ public abstract class AbstractComponentImpl implements SerializableData {
     @Nonnull
     public Collapsible asCollapsible() {
         return toComponentType(Collapsible.class);
+    }
+
+    @Nonnull
+    public ColorPicker asColorPicker() {
+        return toComponentType(ColorPicker.class);
     }
 
     protected <T extends Component> T toComponentType(Class<T> type) {

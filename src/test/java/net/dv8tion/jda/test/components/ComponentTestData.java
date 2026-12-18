@@ -24,6 +24,7 @@ import net.dv8tion.jda.api.components.checkbox.Checkbox;
 import net.dv8tion.jda.api.components.checkboxgroup.CheckboxGroup;
 import net.dv8tion.jda.api.components.collapsible.Collapsible;
 import net.dv8tion.jda.api.components.collapsible.CollapsibleItem;
+import net.dv8tion.jda.api.components.colorpicker.ColorPicker;
 import net.dv8tion.jda.api.components.container.Container;
 import net.dv8tion.jda.api.components.filedisplay.FileDisplay;
 import net.dv8tion.jda.api.components.label.Label;
@@ -102,6 +103,7 @@ public class ComponentTestData {
             case OVERFLOW_MENU -> OverflowMenu.ofSingleGroup(MenuActionItem.ofDefault("customId", "label"));
             case MENU_ACTION_ITEM -> MenuActionItem.ofDefault("customId", "label");
             case COLLAPSIBLE -> Collapsible.of(CollapsibleItem.of("label", TextDisplay.of("Hello, World!")));
+            case COLOR_PICKER -> ColorPicker.of("color-picker");
         };
     }
 
