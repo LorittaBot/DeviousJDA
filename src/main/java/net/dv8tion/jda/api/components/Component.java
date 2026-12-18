@@ -136,6 +136,7 @@ public interface Component {
         CHECKBOX(23, false, true),
         OVERFLOW_MENU(25, true, false),
         MENU_ACTION_ITEM(26, true, false),
+        COLLAPSIBLE(24, true, false),
         ;
 
         private final int key;

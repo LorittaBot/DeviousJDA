@@ -18,6 +18,8 @@ package net.dv8tion.jda.test.components;
 
 import net.dv8tion.jda.api.components.Component;
 import net.dv8tion.jda.api.components.actionrow.ActionRow;
+import net.dv8tion.jda.api.components.collapsible.Collapsible;
+import net.dv8tion.jda.api.components.collapsible.CollapsibleItem;
 import net.dv8tion.jda.api.components.container.Container;
 import net.dv8tion.jda.api.components.overflowmenu.OverflowMenu;
 import net.dv8tion.jda.api.components.overflowmenu.OverflowMenuGroup;
@@ -93,6 +95,14 @@ public class ComponentPathIteratorTests {
                             .toList();
                     verify(overflowMenu, times(1)).getGroups();
                     verify(group, times(1)).getComponents();
+                }
+                case COLLAPSIBLE -> {
+                    var item = mock(CollapsibleItem.class);
+                    var collapsible = spy(Collapsible.of(item));
+                    ComponentPathIterator.createStream("root", Collections.singleton(collapsible))
+                            .toList();
+                    verify(collapsible, times(1)).getItems();
+                    verify(item, times(1)).getComponents();
                 }
                 default ->
                     fail(
